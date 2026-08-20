@@ -1,7 +1,7 @@
 ### Hi, I'm Braxton 👋
 
 **GRC & technical risk professional** working in regulated financial-services and
-enterprise environments. I sit where control frameworks meet real systems —
+enterprise environments. I sit where control frameworks meet real systems
 mapping controls across **NIST CSF, CIS Controls, FFIEC, GLBA, PCI-DSS, SOX, and
 NIST 800-53**, assessing inherent and residual risk, and making evidence
 audit- and examination-ready. I care about compliance work that holds up under
@@ -44,7 +44,7 @@ graph LR
 A solo-built Python tool that assesses an organization's security and control
 posture, validating **every control mapping in real time against the live Secure
 Controls Framework (SCF) catalog** (1,468 controls) rather than a static reference.
-The SCF crosswalk lets one assessment speak to multiple frameworks at once —
+The SCF crosswalk lets one assessment speak to multiple frameworks at once
 the same problem I work daily when a single control has to satisfy FFIEC, PCI-DSS,
 and NIST CSF simultaneously.
 
@@ -52,12 +52,12 @@ The design principle is refusal-to-guess:
 
 - Validates every control ID against the live SCF API before it enters a report,
   and **halts the pipeline** rather than publish an unverified mapping.
-- Reports **honest coverage** against real framework denominators — it explicitly
+- Reports **honest coverage** against real framework denominators it explicitly
   flags framework functions with zero coverage instead of inflating a percentage.
 - Applies a consistent 5×5 inherent/residual risk-scoring model
   (Low / Medium / High / Critical) across every finding.
-- Uses an AI narrative layer only to *restate already-verified facts* — it never
-  decides a control mapping or a risk score, and every AI-drafted line carries
+- Uses an AI narrative layer only to *restate already-verified facts* it never
+  decides a control mapping or a risk score, and every AI drafted line carries
   provenance back to its source.
 
 👉 **[grc-assessment-engine](./grc-assessment-engine)** — the engine plus a full
