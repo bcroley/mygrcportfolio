@@ -11,6 +11,25 @@ I also build my own assessment tooling.
 
 ---
 
+#### Governance angle
+
+- The engine is a practical maturity and gap tool: it measures coverage against
+  real framework denominators and flags functions with zero coverage instead of
+  inflating a percentage.
+- Every control mapping is validated before it enters a report, which is the
+  evidence standard a governance lead needs when publishing KPIs or a
+  remediation tracker.
+- Inherent and residual scoring, plus structured findings, support issue intake,
+  prioritization, and gap remediation.
+- The optional AI narrative layer may only restate already verified facts. It
+  does not decide a mapping or a risk score, which models responsible AI use
+  inside a GRC workflow.
+- This repo shows cybersecurity GRC depth (NIST CSF, control design, third-party
+  risk). Pair it with the Data and AI Governance Playbook so the account also
+  shows decision rights, stewardship, and responsible AI governance.
+
+---
+
 #### What I work on
 
 - **Governance & control framework management** — maintaining control libraries and
@@ -86,7 +105,7 @@ is trust, that rigor is the product.
 
 #### 📜 Certifications
 
-AWS Cloud Practitioner · CompTIA Security+ · CISA *(in progress)*
+AWS Cloud Practitioner · CompTIA Security+
 
 ---
 
